@@ -1,10 +1,10 @@
-# 🛒 Supermarket Customer Behavior Prediction — Markov Chains
+# Supermarket Customer Behavior Prediction — Markov Chains
 
 > Academic project — **Probabilistic Modeling** course
 
 An interactive **Streamlit** application that models how customers move through a supermarket with a **discrete-time Markov chain**, then predicts their next aisle and the most visited aisles in the long run.
 
-## ✨ Features
+## Features
 
 1. **Record customer paths** — click on the aisles (Fruits, Bakery, Dairy, Drinks...) in the order a customer visits them, from the **Entrance** to the **Checkout**. Random example customers can also be generated.
 2. **Build the model automatically** — the app counts every transition *i → j* and computes the **transition matrix** *P*, where *P(i, j) = number of i → j moves / total moves leaving i*. The **Checkout** is an **absorbing state**.
@@ -19,21 +19,21 @@ An interactive **Streamlit** application that models how customers move through 
 
    This gives the share of visits for each aisle and the most visited one.
 
-## 🧭 How it works
+## How it works
 
 ```mermaid
 flowchart LR
-    A["🧍 Customer paths<br/>Entrance → aisles → Checkout"] --> B["🔢 Transition counts<br/>i → j"]
-    B --> C["📐 Transition matrix P"]
-    C --> D["🔮 Prediction<br/>π₀ · Pⁿ"]
-    C --> E["📊 Stationary distribution<br/>πP = π"]
+    A["Customer paths<br/>Entrance → aisles → Checkout"] --> B["Transition counts<br/>i → j"]
+    B --> C["Transition matrix P"]
+    C --> D["Prediction<br/>π₀ · Pⁿ"]
+    C --> E["Stationary distribution<br/>πP = π"]
 ```
 
-## 🛠️ Tech stack
+## Tech stack
 
 Python · Streamlit · NumPy · pandas · Matplotlib · NetworkX
 
-## 🚀 Getting started
+## Getting started
 
 ```bash
 git clone https://github.com/zainab463/supermarket-markov-chain.git
@@ -42,10 +42,10 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app opens in your browser. Click **🎲 Charger un exemple** (*load an example*) in the sidebar to try it instantly.
+The app opens in your browser. Click **Charger un exemple** (*load an example*) in the sidebar to try it instantly.
 
 > The interface is in French.
 
-## 👩‍💻 Author
+## Author
 
 **Zainab Miladi** — [@zainab463](https://github.com/zainab463)
